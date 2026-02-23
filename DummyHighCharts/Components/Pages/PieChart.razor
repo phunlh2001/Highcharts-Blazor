@@ -1,0 +1,42 @@
+@page "/pie-chart"
+@rendermode InteractiveServer
+
+<PageTitle>Pie Chart</PageTitle>
+
+<h3>Pie Chart</h3>
+
+<div class="row mb-3">
+    <div class="col-md-12">
+        <label class="form-label">Adjust Slice Sizes:</label>
+        <div class="row g-3">
+            <div class="col-auto">
+                <label class="form-label">Water:</label>
+                <input type="number" class="form-control" @bind="waterValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Fat:</label>
+                <input type="number" class="form-control" @bind="@fatValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Carbohydrates:</label>
+                <input type="number" class="form-control" @bind="@carbValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Protein:</label>
+                <input type="number" class="form-control" @bind="@proteinValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Ash:</label>
+                <input type="number" class="form-control" @bind="@ashValue" />
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <button class="btn btn-primary" @onclick="UpdateChart">
+                Confirm
+            </button>
+        </div>
+    </div>
+</div>
+
+<div id="pieChartContainer"></div>

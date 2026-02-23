@@ -1,0 +1,44 @@
+@page "/column-chart"
+@rendermode InteractiveServer
+
+<PageTitle>Column Chart</PageTitle>
+
+<h3>Column Chart</h3>
+
+<div class="row mb-3">
+    <div class="col-md-12">
+        <label class="form-label">Update Data Point:</label>
+        <div class="row g-3">
+            <div class="col-auto">
+                <label class="form-label">Apples:</label>
+                <input type="number" class="form-control" @bind="appleValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Organes:</label>
+                <input type="number" class="form-control" @bind="orangeValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Pears:</label>
+                <input type="number" class="form-control" @bind="pearValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Bananas:</label>
+                <input type="number" class="form-control" @bind="bananaValue" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Plums:</label>
+                <input type="number" class="form-control" @bind="plumValue" />
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <button class="btn btn-primary" @onclick="UpdateChart">
+                Confirm
+            </button>
+        </div>
+    </div>
+</div>
+
+<div id="columnChartContainer" style="width:100%; height:400px;"></div>
+
+

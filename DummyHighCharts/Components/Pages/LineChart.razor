@@ -1,0 +1,20 @@
+@page "/line-chart"
+@rendermode InteractiveServer
+
+<PageTitle>Line Chart</PageTitle>
+
+<h3>Line Chart</h3>
+
+<div class="row mb-3">
+    <div class="col-md-4">
+        <label for="pointValue" class="form-label">Add Data Point to Line:</label>
+        <div class="input-group">
+            <input type="number" id="pointValue" class="form-control" @bind="newPointValue" />
+            <button class="btn btn-success" @onclick="AddPoint">Add Point</button>
+        </div>
+    </div>
+</div>
+
+<div id="lineChartContainer"></div>
+
+
